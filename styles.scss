@@ -1,0 +1,98 @@
+// seletor { propriedade: valor; }
+
+// Seletor Global
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: aquamarine;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+// Cores e tipografia
+header {
+  // cores em ingles:  red, green, yellow, pink
+
+  // RGB ( RED, GREEN, BLUE ) - Vermelho, verde e azul
+  // 0 a 255
+  // RGBA (RED, GREEN, BLUE, ALPHA)
+  background-color: rgba(0, 0, 255, 0.8);
+  color: white;
+
+  ul {
+    border: solid;
+    height: 20vh;
+
+    // Ativa o flexbox e os itens ficam em linha
+    display: flex;
+
+    // Espaçamento entre os itens
+    justify-content: space-evenly;
+
+    // Alinhamento vertical
+    align-items: center;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  a {
+    color: white;
+    text-decoration: none;
+  }
+}
+
+// Tag
+h2 {
+  color: red;
+
+  // font-family → define a fonte.
+  // font-size → tamanho.
+  // font-weight → espessura (normal, bold).
+
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  font-size: 16px;
+}
+
+// Medidas
+// Fixas: PX (Não mudam)
+// Relativas: %, VW, VH (Mudam conforme o tamanho da tela /(vw) Viewport width - Viewport height (vh))
+// class  é um seletor que podemos repetir/reutilizar
+.card {
+  border: solid;
+  /* Medida fixa (PX)*/
+  border-radius: 10px;
+  padding: 10px;
+  /* Medida relativa - viewport */
+  width: 30vw;
+
+  // CORES
+  // Hexadecimal
+  background-color: #e0e1dd;
+
+  img {
+    /* Medida relativa - porcentagem */
+    width: 100%;
+    height: 40vh;
+  }
+
+  button {
+    background-color: green;
+    width: 100%;
+  }
+}
+
+.banner {
+  background-image: url("https://img.freepik.com/vetores-gratis/cartaz-de-tempo-de-filme-de-cinema-horizontal-realista-com-carretel-de-badalo-de-bilhetes-de-lanches-de-oculos-3d-em-fundo-azul-com-ilustracao-vetorial-bokeh_1284-77013.jpg");
+  // border: solid;
+  height: 40vh;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
